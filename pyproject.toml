@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arrhythmia"
+version = "0.1.0"
+description = "Synthetic wearable arrhythmia detection demo (PTB-XL-style). Research demo only."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn>=1.4",
+  "scipy",
+  "matplotlib",
+  "seaborn",
+  "joblib",
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic>=2",
+  "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "httpx",
+  "ruff",
+  "jupyterlab",
+  "nbformat",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

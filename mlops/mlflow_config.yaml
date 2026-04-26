@@ -1,0 +1,8 @@
+experiment_name: "wearable_arrhythmia_ecg"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "13_healthcare_bio"
+  project_id: "63"
+  disclaimer: "research-demo-synthetic-not-clinical"
